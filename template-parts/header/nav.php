@@ -6,14 +6,18 @@
  * @package Aquila
  * 
  */
+
+// instantiate the Menu class
+$menu_class = \Aquila_Theme\Inc\Menus::get_instance();
+$header_menu_id = $menu_class->get_menu_id('aquila-header-menu');
+
+$header_menus = wp_get_nav_menu_items($header_menu_id);
+
 ?>
 
 <nav class="navbar navbar-expand-lg bg-body-tertiary">
 	<div class="container-fluid">
-		<?php 
-			if (function_exists('the_custom_logo')) {
-				the_custom_logo();
-		} ?>
+		<a class="navbar-brand" href="#">Navbar</a>
 		<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
 			<span class="navbar-toggler-icon"></span>
 		</button>
