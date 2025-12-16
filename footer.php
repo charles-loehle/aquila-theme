@@ -7,7 +7,7 @@
  * 
  */
 ?>
-
+<h2>Hey footer.php</h2>
 <?php wp_footer() ?>
 </div>
 </div>
